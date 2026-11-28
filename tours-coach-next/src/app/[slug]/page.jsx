@@ -138,9 +138,9 @@ export default async function DynamicPage({ params }) {
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "CAD",
-        "lowPrice": fleet.rate ? fleet.rate.replace(/[^0-9]/g, '') : "105",
+        "lowPrice": "105",
         "highPrice": "250",
-        "price": fleet.rate ? fleet.rate.replace(/[^0-9]/g, '') : "175",
+        "price": "175",
         "availability": "https://schema.org/InStock",
         "url": `https://www.tourscoachcharter.com/${slug}`
       },

@@ -30,28 +30,32 @@ export default function HomeClient() {
         name: "14 Passenger Executive Van",
         key: "14-passenger-van-service",
         desc: "Ideal for Pearson Airport YYZ transfers, executive VIP dinners, and small groups.",
-        rate: "From $115 / hr CAD"
+        rateBadge: "Guaranteed Lowest Rate",
+        rateTag: "Fast 15-Min Response"
       };
     } else if (count <= 36) {
       return {
         name: "24 - 36 Passenger Mini Coach",
         key: "mini-coach-bus-charter",
         desc: "Perfect for corporate offsites, wedding guest shuttles, and Niagara day tours.",
-        rate: "From $140 / hr CAD"
+        rateBadge: "Best Rate Guarantee",
+        rateTag: "All-Inclusive Route Pricing"
       };
     } else if (count <= 56) {
       return {
         name: "56 Passenger Luxury Coach Bus",
         key: "luxury-coach-bus-charter",
         desc: "Full-size highway motorcoach with onboard restroom, Wi-Fi, and massive luggage bays.",
-        rate: "From $175 / hr CAD"
+        rateBadge: "5% Price Beat Guarantee",
+        rateTag: "Volume Event Rates"
       };
     } else {
       return {
         name: "Multi-Coach Fleet / Synchronized Charter",
         key: "luxury-coach-bus-charter",
         desc: "Synchronized multiple 56-passenger motorcoaches for conventions and large groups.",
-        rate: "Volume Fleet Discount"
+        rateBadge: "Volume Fleet Discount",
+        rateTag: "Dedicated Fleet Coordinator"
       };
     }
   };
@@ -244,7 +248,14 @@ export default function HomeClient() {
                     <div className="text-left text-xs leading-tight">
                       <div className="font-extrabold text-slate-900 text-sm">{recommended.name}</div>
                       <div className="text-slate-600 mt-0.5">{recommended.desc}</div>
-                      <div className="text-red-600 font-bold mt-1">{recommended.rate}</div>
+                      <div className="flex flex-wrap items-center gap-2 mt-1.5">
+                        <span className="inline-flex items-center gap-1 text-[11px] font-black text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-md">
+                          <CheckCircle size={12} className="text-emerald-600" /> {recommended.rateBadge}
+                        </span>
+                        <span className="text-[11px] font-bold text-red-600">
+                          ⚡ {recommended.rateTag}
+                        </span>
+                      </div>
                     </div>
                   </div>
 
@@ -344,8 +355,8 @@ export default function HomeClient() {
                     </span>
                   </div>
                   <div className="absolute bottom-3 right-3">
-                    <span className="bg-red-600 text-white text-xs font-extrabold px-2.5 py-1 rounded-lg shadow-md">
-                      {vehicle.rate || 'Custom CAD'}
+                    <span className="bg-emerald-600 text-white text-xs font-black px-2.5 py-1 rounded-lg shadow-md flex items-center gap-1">
+                      <Check size={12} /> Best Rate Guarantee
                     </span>
                   </div>
                 </div>

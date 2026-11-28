@@ -144,7 +144,7 @@ export default function FleetDetailClient({ data, slug }) {
       luggage: "14 Bags",
       restroom: "No",
       power: "USB Outlets",
-      rate: "From $115/hr",
+      rate: "Best Rate Guaranteed",
       bestFor: "Airport & VIP Shuttles"
     },
     {
@@ -154,7 +154,7 @@ export default function FleetDetailClient({ data, slug }) {
       luggage: "30 Bags",
       restroom: "Select Models",
       power: "USB & Power",
-      rate: "From $140/hr",
+      rate: "Best Rate Guaranteed",
       bestFor: "Corporate & Weddings"
     },
     {
@@ -164,7 +164,7 @@ export default function FleetDetailClient({ data, slug }) {
       luggage: "In-Cabin",
       restroom: "No",
       power: "No",
-      rate: "From $105/hr",
+      rate: "Best Rate Guaranteed",
       bestFor: "Field Trips & Camps"
     },
     {
@@ -174,7 +174,7 @@ export default function FleetDetailClient({ data, slug }) {
       luggage: "56+ Large Bays",
       restroom: "Yes (Sanitized)",
       power: "110V & USB Every Row",
-      rate: "From $175/hr",
+      rate: "Best Rate Guaranteed",
       bestFor: "Conferences & Long Tours"
     }
   ];
@@ -317,27 +317,40 @@ export default function FleetDetailClient({ data, slug }) {
           <div className="lg:col-span-5 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-xl relative overflow-hidden">
             <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-red-600 via-blue-900 to-red-600"></div>
 
-            {/* Pricing Header */}
+            {/* Pricing & Booking Incentive Header */}
             <div className="mb-6 pb-6 border-b border-slate-100">
-              <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 block mb-1">
-                Charter Rate Breakdown
-              </span>
-              <div className="flex items-baseline justify-between gap-2">
+              <div className="flex items-center justify-between mb-1">
+                <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400">
+                  Custom Route Pricing
+                </span>
+                <span className="text-[11px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200 flex items-center gap-1">
+                  ⚡ 15-Min Response
+                </span>
+              </div>
+              <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-2">
                 <div>
-                  <span className="text-3xl sm:text-4xl font-black text-blue-950 tracking-tight">
-                    {data.rate}
+                  <span className="text-2xl sm:text-3xl font-black text-blue-950 tracking-tight block">
+                    Best Rate Guaranteed
+                  </span>
+                  <span className="text-xs font-semibold text-slate-500 mt-0.5 block">
+                    All-inclusive custom quote tailored to your exact itinerary
                   </span>
                 </div>
-                <div className="text-right">
-                  <span className="text-[11px] text-slate-400 font-semibold block">Full Day Flat Rate</span>
-                  <span className="text-base sm:text-lg font-black text-slate-800">
-                    {data.dailyRate || "From $1,450 / day"}
+                <div className="sm:text-right mt-1 sm:mt-0">
+                  <span className="inline-block bg-blue-50 text-blue-900 font-black text-xs px-2.5 py-1 rounded-md border border-blue-200">
+                    100% Free • No Obligation
                   </span>
                 </div>
               </div>
-              <div className="mt-3 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-red-50 text-red-700 text-xs font-bold border border-red-100">
-                <Award size={13} className="text-red-600 flex-shrink-0" />
-                <span>Price Beat Guarantee: 5% Below Any Competitor</span>
+              <div className="mt-3 flex flex-wrap gap-2">
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-red-50 text-red-700 text-xs font-bold border border-red-100">
+                  <Award size={13} className="text-red-600 flex-shrink-0" />
+                  <span>5% Price Beat Guarantee</span>
+                </div>
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-slate-50 text-slate-700 text-xs font-semibold border border-slate-200">
+                  <CheckCircle size={13} className="text-emerald-600 flex-shrink-0" />
+                  <span>Driver, Fuel & Insurance Included</span>
+                </div>
               </div>
             </div>
 
@@ -409,13 +422,13 @@ export default function FleetDetailClient({ data, slug }) {
 
           <div className="max-w-2xl mb-8">
             <span className="text-xs font-black text-red-400 uppercase tracking-widest bg-red-950/60 border border-red-800/40 px-3 py-1 rounded-full">
-              Transparent Pricing Estimator
+              Custom Itinerary Pricing
             </span>
             <h2 className="text-2xl sm:text-3xl font-black mt-3 tracking-tight">
-              Instant Rental Cost Calculator for the {data.shortName || data.name}
+              Charter Duration & Route Planner for the {data.shortName || data.name}
             </h2>
             <p className="text-slate-300 text-xs sm:text-sm mt-2">
-              Select your expected itinerary duration below to view estimated flat rates and per-passenger cost breakdowns.
+              Select your expected itinerary length below. Every charter is custom-quoted to ensure you receive our lowest direct fleet rate without paying for unused hours or deadhead mileage.
             </p>
           </div>
 
@@ -425,7 +438,7 @@ export default function FleetDetailClient({ data, slug }) {
               { id: '4h', label: '4-Hour Half Day', sub: 'Local Event / Shuttle' },
               { id: '8h', label: '8-Hour Full Day', sub: 'GTA & Niagara Falls' },
               { id: '12h', label: '12-Hour Day Trip', sub: 'Blue Mtn / Muskoka' },
-              { id: '2d', label: '2-Day Weekend', sub: 'Montreal / Ottawa' }
+              { id: '2d', label: 'Multi-Day Charter', sub: 'Montreal / Ottawa' }
             ].map(tab => (
               <button
                 key={tab.id}
@@ -446,12 +459,12 @@ export default function FleetDetailClient({ data, slug }) {
           {/* Calculator Output Grid */}
           <div className="bg-slate-800/80 border border-slate-700/80 rounded-2xl p-6 flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="space-y-1 text-center md:text-left">
-              <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Estimated Charter Total (CAD)</span>
-              <div className="text-3xl sm:text-4xl font-black text-white tracking-tight">
-                ${minPrice.toLocaleString()} - ${maxPrice.toLocaleString()} <span className="text-sm font-bold text-slate-400">CAD</span>
+              <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">All-Inclusive Rate Guarantee</span>
+              <div className="text-2xl sm:text-3xl font-black text-white tracking-tight">
+                Direct Fleet Pricing
               </div>
               <div className="text-xs text-emerald-400 font-semibold flex items-center justify-center md:justify-start gap-1 pt-1">
-                <Check size={14} /> Works out to only ~<strong className="text-white">${perPaxEstimate} CAD</strong> per passenger for a full group!
+                <Check size={14} /> Guaranteed 5% below any competitor written quote • All fuel, driver & tolls included
               </div>
             </div>
 
@@ -459,9 +472,9 @@ export default function FleetDetailClient({ data, slug }) {
               <button
                 type="button"
                 onClick={handleOpenQuote}
-                className="w-full sm:w-auto bg-red-600 hover:bg-red-700 text-white font-black py-3.5 px-6 rounded-xl transition shadow-lg flex items-center justify-center gap-2 cursor-pointer text-sm"
+                className="w-full sm:w-auto bg-red-600 hover:bg-red-700 text-white font-black py-3.5 px-6 rounded-xl transition shadow-lg flex items-center justify-center gap-2 cursor-pointer text-sm hover:shadow-red-600/30 active:scale-98"
               >
-                <span>Lock In This Rate</span>
+                <span>Check Exact Rate for Your Itinerary</span>
                 <ArrowRight size={16} />
               </button>
             </div>
@@ -595,7 +608,7 @@ export default function FleetDetailClient({ data, slug }) {
                 <th className="p-4 font-black">Luggage</th>
                 <th className="p-4 font-black">Restroom</th>
                 <th className="p-4 font-black">Amenities</th>
-                <th className="p-4 font-black">Starting Rate</th>
+                <th className="p-4 font-black">Charter Rates</th>
                 <th className="p-4 font-black text-right">Action</th>
               </tr>
             </thead>
@@ -619,7 +632,7 @@ export default function FleetDetailClient({ data, slug }) {
                     <td className="p-4 text-slate-700">{f.luggage}</td>
                     <td className="p-4 text-slate-700">{f.restroom}</td>
                     <td className="p-4 text-slate-700">{f.power}</td>
-                    <td className="p-4 font-black text-blue-900">{f.rate}</td>
+                    <td className="p-4 font-black text-emerald-700 text-xs sm:text-sm flex items-center gap-1.5 pt-5"><CheckCircle size={13} className="text-emerald-600 flex-shrink-0" /> Best Rate Guarantee</td>
                     <td className="p-4 text-right">
                       {isCurrent ? (
                         <button 

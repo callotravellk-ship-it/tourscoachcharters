@@ -63,8 +63,8 @@ export const FLEET_DATA = {
     category: "Full Size Motorcoach",
     pax: "56 Passengers",
     luggage: "56 Large Suitcases (Heated Bays) + 56 Overhead Bins",
-    rate: "From $175 / hr (CAD)",
-    dailyRate: "From $1,450 / day (CAD)",
+    rate: "Best Rate Guaranteed",
+    dailyRate: "Custom Route Pricing",
     searchKeywords: "56 passenger coach bus rental, luxury coach charter ontario, rent a coach bus toronto, coach bus rental canada, charter bus rental canada",
     desc: "The gold standard for long-distance group travel across Canada and large-scale Ontario corporate movements. Our 56 passenger luxury coach bus rental fleet offers supreme highway comfort, panoramic sightseeing windows, an onboard restroom, high-speed Wi-Fi, 110V power outlets at every seat, and massive undercarriage luggage storage.",
     features: [
@@ -91,8 +91,8 @@ export const FLEET_DATA = {
     category: "Mid-Size Executive Bus",
     pax: "24 - 36 Passengers",
     luggage: "25-30 Suitcases + Overhead Racks",
-    rate: "From $140 / hr (CAD)",
-    dailyRate: "From $1,150 / day (CAD)",
+    rate: "Best Rate Guaranteed",
+    dailyRate: "Custom Route Pricing",
     searchKeywords: "minibus rental toronto, coach bus vs minibus rental for events, corporate shuttle services GTA",
     desc: "The ultimate balance of maneuverability, luxury, and capacity. Our 24 to 36 passenger mini coach bus rental is ideal for corporate offsites, wedding parties, golf trips, and regional tours throughout Toronto, the GTA, and Niagara. Enjoy full coach amenities in a nimble package.",
     features: [
@@ -119,8 +119,8 @@ export const FLEET_DATA = {
     category: "Executive High-Roof Van",
     pax: "Up to 14 Passengers",
     luggage: "14 Large Bags + Carry-Ons",
-    rate: "From $115 / hr (CAD)",
-    dailyRate: "From $850 / day (CAD)",
+    rate: "Best Rate Guaranteed",
+    dailyRate: "Custom Route Pricing",
     searchKeywords: "passenger van rental GTA, executive coach charter canada, airport shuttle toronto",
     desc: "Premium chauffeured passenger van rental in the Greater Toronto Area. High-roof design allows passengers to stand comfortably, while dedicated rear cargo space accommodates airport luggage with ease. Perfect for VIP corporate transfers and small group outings.",
     features: [
@@ -145,8 +145,8 @@ export const FLEET_DATA = {
     category: "Economical Group Transport",
     pax: "48 Adults / 56 Children",
     luggage: "Under-seat / In-cabin space",
-    rate: "From $105 / hr (CAD)",
-    dailyRate: "From $750 / day (CAD)",
+    rate: "Best Rate Guaranteed",
+    dailyRate: "Custom Route Pricing",
     searchKeywords: "school bus rental toronto, affordable school field trip bus canada, sports team bus rental ontario",
     desc: "The most budget-friendly, dependable group transportation solution across Ontario. Safe, robust, and certified for school field trips, day camps, sports leagues, and festival park-and-ride shuttles. Driven by fully screened, professional school bus drivers.",
     features: [

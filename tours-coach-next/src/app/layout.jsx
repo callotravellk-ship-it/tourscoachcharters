@@ -185,26 +185,18 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
-        {/* Structured Schema.org JSON-LD */}
+        {/* Google Tag (AW-18421379566) & Analytics */}
         <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          async
+          src="https://www.googletagmanager.com/gtm.js?id=AW-18421379566"
         />
-
-        {/* Combined Google Analytics & Google Ads */}
-        <Script 
-          src="https://www.googletagmanager.com/gtag/js?id=AW-18421379566" 
-          strategy="afterInteractive" 
-        />
-        <Script 
-          id="google-tags-init" 
-          strategy="afterInteractive"
+        <script
           dangerouslySetInnerHTML={{
             __html: `
               window.dataLayer = window.dataLayer || [];
               function gtag(){dataLayer.push(arguments);}
               gtag('js', new Date());
-              
+
               gtag('config', 'G-42VZGH60KM');
               gtag('config', 'AW-18421379566');
               gtag('config', 'AW-18421379566/hkc2COWC-fAcEO7j_89E', {
@@ -212,6 +204,12 @@ export default function RootLayout({ children }) {
               });
             `
           }}
+        />
+
+        {/* Structured Schema.org JSON-LD */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
 
         {/* Meta Pixel */}
